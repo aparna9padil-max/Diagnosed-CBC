@@ -1,0 +1,222 @@
+/* =========================
+   GOOGLE FONT
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#f5f7fb;
+    overflow-x:hidden;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar{
+    padding:18px 0;
+    background:rgba(0,0,0,0.75);
+    backdrop-filter:blur(6px);
+}
+
+.navbar-brand{
+    font-size:30px;
+    font-weight:700;
+    color:white !important;
+}
+
+.nav-link{
+    color:white !important;
+    font-size:18px;
+    margin-left:20px;
+    transition:0.3s;
+}
+
+.nav-link:hover{
+    color:#ff4d4d !important;
+}
+
+/* =========================
+   HOME PAGE
+========================= */
+
+.hero{
+
+    height:100vh;
+
+    background-image:
+    linear-gradient(rgba(0,0,0,0.65),
+    rgba(0,0,0,0.65)),
+    url('https://images.unsplash.com/photo-1579684385127-1ef15d508118');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+    color:white;
+}
+
+.hero h1{
+    font-size:80px;
+    font-weight:700;
+}
+
+.hero p{
+    font-size:24px;
+    margin-top:20px;
+    line-height:1.8;
+}
+
+.hero .btn{
+    padding:14px 35px;
+    border-radius:50px;
+    font-size:20px;
+    margin-top:20px;
+}
+
+/* =========================
+   ABOUT PAGE
+========================= */
+
+.about-section{
+    padding-top:140px;
+    padding-bottom:80px;
+    background:white;
+}
+
+.about-section h1{
+    font-size:55px;
+    font-weight:700;
+}
+
+.about-section p{
+    font-size:20px;
+    line-height:1.8;
+}
+
+.feature-card{
+
+    border:none;
+    border-radius:20px;
+    transition:0.4s;
+    box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+.feature-card:hover{
+
+    transform:translateY(-10px);
+}
+
+/* =========================
+   PREDICT PAGE
+========================= */
+
+.predict-section{
+    padding-top:120px;
+    padding-bottom:60px;
+}
+
+.predict-card{
+
+    border:none;
+    border-radius:25px;
+    box-shadow:0 8px 30px rgba(0,0,0,0.1);
+}
+
+.predict-card h2{
+    color:#dc3545;
+    font-weight:700;
+}
+
+.form-control{
+
+    height:50px;
+    border-radius:12px;
+    margin-bottom:15px;
+}
+
+.form-control:focus{
+
+    box-shadow:none;
+    border:2px solid #dc3545;
+}
+
+.predict-btn{
+
+    padding:12px 40px;
+    border-radius:50px;
+    font-size:18px;
+}
+
+/* =========================
+   RESULT BOX
+========================= */
+
+.result-box{
+
+    margin-top:40px;
+    padding:25px;
+    border-radius:20px;
+    background:#eafaf1;
+    border-left:8px solid green;
+}
+
+.result-box h3{
+    color:green;
+    font-weight:700;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:25px;
+}
+
+footer h4{
+    font-weight:700;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .hero h1{
+        font-size:50px;
+    }
+
+    .hero p{
+        font-size:18px;
+    }
+
+    .about-section h1{
+        font-size:40px;
+    }
+
+    .navbar-brand{
+        font-size:24px;
+    }
+
+}

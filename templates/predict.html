@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Predict CBC</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet"
+href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body class="bg-light">
+
+<!-- Navbar -->
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+
+<div class="container">
+
+<a class="navbar-brand fw-bold" href="/">
+🩸 Diagnosed CBC
+</a>
+
+<div>
+
+<a href="/" class="btn btn-outline-light me-2">
+Home
+</a>
+
+<a href="/about"
+class="btn btn-outline-light me-2">
+About
+</a>
+
+<a href="/predict"
+class="btn btn-danger">
+Predict
+</a>
+
+</div>
+
+</div>
+
+</nav>
+
+<!-- Form Section -->
+
+<div class="container py-5">
+
+<div class="card shadow-lg p-5 border-0 rounded-4">
+
+<h2 class="text-center mb-5 fw-bold">
+CBC Prediction Form
+</h2>
+
+<form method="POST">
+
+<div class="row">
+
+<div class="col-md-4 mb-3">
+<label>WBC</label>
+<input type="text"
+name="wbc"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>LYMp</label>
+<input type="text"
+name="lymp"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>NEUTp</label>
+<input type="text"
+name="neutp"
+class="form-control"
+required>
+</div>
+<div class="col-md-4 mb-3">
+<label>LYMn</label>
+<input type="text"
+name="lymn"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>NEUTn</label>
+<input type="text"
+name="neutn"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>RBC</label>
+<input type="text"
+name="rbc"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>HGB</label>
+<input type="text"
+name="hgb"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>HCT</label>
+<input type="text"
+name="hct"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>MCV</label>
+<input type="text"
+name="mcv"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>MCH</label>
+<input type="text"
+name="mch"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>MCHC</label>
+<input type="text"
+name="mchc"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>PLT</label>
+<input type="text"
+name="plt"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>PDW</label>
+<input type="text"
+name="pdw"
+class="form-control"
+required>
+</div>
+
+<div class="col-md-4 mb-3">
+<label>PCT</label>
+<input type="text"
+name="pct"
+class="form-control"
+required>
+</div>
+
+</div>
+
+<div class="text-center mt-4">
+
+<button class="btn btn-danger btn-lg px-5">
+Predict
+</button>
+
+</div>
+
+</form>
+
+{% if prediction %}
+
+<div class="alert alert-success mt-5 text-center">
+
+<h2>Prediction Result</h2>
+
+<h3>{{ prediction }}</h3>
+
+</div>
+
+{% endif %}
+
+</div>
+
+</div>
+
+</body>
+</html>
